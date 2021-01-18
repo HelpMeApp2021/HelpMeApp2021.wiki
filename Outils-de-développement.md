@@ -19,7 +19,17 @@ https://flutter.dev/docs/get-started/install
 
 Il faut passer sur le canal `beta` du SDK Flutter et Dart en suivant les indications.
 
+Vous devez avoir Google Chrome d'installé sur Linux et/ou Edge sous Windows.
+
 https://flutter.dev/docs/get-started/web
+
+Pour ajouter le support il suffit juste de taper les commandes suivantes :
+
+```bash
+flutter channel beta
+flutter upgrade
+flutter config --enable-web
+```
 
 ## Android Studio
 
