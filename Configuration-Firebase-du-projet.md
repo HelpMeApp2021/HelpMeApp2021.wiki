@@ -1,6 +1,6 @@
 # Configuration Firebase du projet
 
-Pour des raisons de sécurités, les fichiers de configuration de Firebase ne sont pas disponibles publiquement, vous devez faire votre propre projet pour tester l'application.
+Pour des raisons de sécurités, les fichiers de configuration de Firebase ne sont pas disponibles publiquement (attention à ne pas push ces identifiants), vous devez faire votre propre projet pour tester l'application.
 
 Créez un projet Firebase https://console.firebase.google.com.
 
