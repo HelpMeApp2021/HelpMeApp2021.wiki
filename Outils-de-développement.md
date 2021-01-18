@@ -1,0 +1,28 @@
+# Installation des outils de développement
+
+On va installer tous les outils nécessaires pour pouvoir développer l'application.
+
+Nous utilisons Flutter Web donc il va nous falloir :
+
+* Flutter
+* Support pour Flutter Web (passage sur le canal beta)
+* Dart
+* Android Studio
+
+## Installation de Flutter
+
+Choisissez votre plateforme et installez le SDK qui contient Flutter et Dart en suivant les indications.
+
+https://flutter.dev/docs/get-started/install
+
+## Support pour Flutter Web
+
+Il faut passer sur le canal `beta` du SDK Flutter et Dart en suivant les indications.
+
+https://flutter.dev/docs/get-started/web
+
+## Android Studio
+
+Vous pouvez installation Android Studio.
+
+https://developer.android.com/studio
