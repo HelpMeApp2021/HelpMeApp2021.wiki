@@ -7,7 +7,7 @@ Nous utilisons Flutter Web donc il va nous falloir :
 * Flutter
 * Support pour Flutter Web (passage sur le canal beta)
 * Dart
-* Android Studio
+* Android Studio / Visual Studio Code
 
 ## Installation de Flutter
 
@@ -31,8 +31,42 @@ flutter upgrade
 flutter config --enable-web
 ```
 
-## Android Studio
+## Android Studio / Visual Studio Code
 
-Vous pouvez installation Android Studio.
+Vous pouvez installation Android Studio ou Visual Studio Code.
+
+Installez les plugins Flutter et Dart pour l'un ou l'autre.
+
+L'environnement de travail doit correctement être configuré.
 
 https://developer.android.com/studio
+
+https://code.visualstudio.com/
+
+### Android Studio
+
+Vous pouvez directement lancer les tests pour une plateforme spécifique via Android Studio.
+
+### Visual Studio Code
+
+Récupérez les devices disponibles en plus d'android et ios via la commande :
+
+```bash
+flutter devices
+```
+
+Par exemple j'ai :
+
+```text
+1 connected device:
+
+Edge (web) • edge • web-javascript • Microsoft Edge 87.0.664.57
+```
+
+Comme on supporte Flutter Web on peut donc tester l'application sur Edge :
+
+```bash
+flutter run -d edge
+```
+
+
