@@ -31,6 +31,14 @@ flutter upgrade
 flutter config --enable-web
 ```
 
+Sur Linux faites attention à avoir le bon chemin vers Flutter si vous utilisez snap :
+
+```/home/USERNAME/snap/flutter/common/flutter```
+
+et pour Dart :
+
+```/home/USERNAME/snap/flutter/common/flutter/bin/cache/dart-sdk```
+
 ## Android Studio / Visual Studio Code
 
 Vous pouvez installation Android Studio ou Visual Studio Code.
